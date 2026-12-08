@@ -1,0 +1,54 @@
+[2026-12-08 09:45:24] [INFO] Starting Server Guardian...
+[2026-12-08 09:45:25] [OK] CPU is healthy: 29%
+[2026-12-08 12:44:28] [INFO] Starting Server Guardian...
+[2026-12-08 12:44:29] [OK] CPU is healthy: 1%
+[2026-12-08 12:44:29] [OK] RAM is healthy: 12%
+[2026-12-08 12:44:29] [OK] Disk on / is healthy: 1%
+[2026-12-08 12:44:29] [WARN] Service 'cron' is DOWN! Attempting self-heal restart...
+[2026-12-08 12:44:31] [RECOVERED] Service 'cron' restarted successfully.
+[2026-12-08 12:44:50] [INFO] Starting Server Guardian...
+[2026-12-08 12:44:50] [ALERT] High CPU: 100% (Limit: 80%)
+[2026-12-08 12:44:50] [OK] RAM is healthy: 12%
+[2026-12-08 12:44:50] [OK] Disk on / is healthy: 1%
+[2026-12-08 12:44:50] [OK] Service 'cron' is running normally.
+[2026-12-08 15:51:34] [INFO] Starting Server Guardian...
+[2026-12-08 15:51:34] [OK] CPU is healthy: 20%
+[2026-12-08 15:51:35] [OK] RAM is healthy: 11%
+[2026-12-08 15:51:35] [OK] Disk on / is healthy: 1%
+[2026-12-08 15:51:36] [OK] Service 'cron' is running normally.
+[2026-12-08 16:05:15] [INFO] Starting Server Guardian...
+[2026-12-08 16:05:15] [OK] CPU is healthy: 23%
+[2026-12-08 16:05:16] [OK] RAM is healthy: 11%
+[2026-12-08 16:05:16] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:05:17] [OK] Service 'cron' is running normally.
+[2026-12-08 16:05:17] [OK] SSH login attempts normal (0 failed attempts).
+[2026-12-08 16:44:12] [INFO] Starting Server Guardian...
+[2026-12-08 16:44:12] [OK] CPU is healthy: 1%
+[2026-12-08 16:44:12] [OK] RAM is healthy: 11%
+[2026-12-08 16:44:12] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:44:12] [OK] Service 'cron' is running normally.
+[2026-12-08 16:44:12] [OK] SSH login attempts normal (0 failed attempts).
+[2026-12-08 16:45:01] [INFO] Starting Server Guardian...
+[2026-12-08 16:45:01] [OK] CPU is healthy: 1%
+[2026-12-08 16:45:01] [OK] RAM is healthy: 12%
+[2026-12-08 16:45:01] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:45:01] [OK] Service 'cron' is running normally.
+[2026-12-08 16:45:01] [OK] SSH login attempts normal (0 failed attempts).
+[2026-12-08 16:50:02] [INFO] Starting Server Guardian...
+[2026-12-08 16:50:03] [OK] CPU is healthy: 15%
+[2026-12-08 16:50:03] [OK] RAM is healthy: 12%
+[2026-12-08 16:50:03] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:50:03] [OK] Service 'cron' is running normally.
+[2026-12-08 16:50:04] [OK] SSH login attempts normal (0 failed attempts).
+[2026-12-08 16:55:01] [INFO] Starting Server Guardian...
+[2026-12-08 16:55:01] [OK] CPU is healthy: 3%
+[2026-12-08 16:55:01] [OK] RAM is healthy: 12%
+[2026-12-08 16:55:01] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:55:01] [OK] Service 'cron' is running normally.
+[2026-12-08 16:55:01] [OK] SSH login attempts normal (0 failed attempts).
+[2026-12-08 16:55:43] [INFO] Starting Server Guardian...
+[2026-12-08 16:55:43] [ALERT] High CPU: 3% (Limit: 1%)
+[2026-12-08 16:55:44] [OK] RAM is healthy: 12%
+[2026-12-08 16:55:44] [OK] Disk on / is healthy: 1%
+[2026-12-08 16:55:44] [OK] Service 'cron' is running normally.
+[2026-12-08 16:55:44] [OK] SSH login attempts normal (0 failed attempts).
